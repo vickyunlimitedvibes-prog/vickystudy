@@ -1,0 +1,58 @@
+/* NAIROVA_THEME_TOKENS_START */
+:root {
+  --nairova-primary: #6C5CE7;
+  --nairova-accent: #A29BFE;
+  --nairova-bg: #F5F3FF;
+  --nairova-surface: rgba(255,255,255,0.88);
+  --nairova-text: #1E293B;
+  --nairova-radius: 18px;
+  --nairova-font: 'Inter', system-ui, -apple-system, sans-serif;
+  --bg-canvas: #F5F3FF;
+  --bg-surface: rgba(255,255,255,0.88);
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --text-primary: #1E293B;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+  --border-subtle: #e2e8f0;
+  --border-default: #cbd5e1;
+  --border-strong: #64748b;
+  --accent-primary: #6C5CE7;
+  --accent-primary-hover: #5a4ad5;
+  --accent-foreground: #ffffff;
+  --accent-soft: rgba(108, 92, 231, 0.11);
+  --status-success: #047857;
+  --status-warning: #b45309;
+  --status-danger: #dc2626;
+  --status-info: #0284c7;
+  --radius-sm: 0.375rem;
+  --radius-md: 18px;
+  --radius-lg: 0.75rem;
+  --space-unit: 0.25rem;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 160ms;
+}
+body[data-nairova-theme] {
+  background-color: var(--bg-canvas) !important;
+  color: var(--text-primary) !important;
+  font-family: var(--nairova-font) !important;
+}
+body[data-nairova-theme] :focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+body[data-nairova-theme] .nairova-themed-card,
+body[data-nairova-theme] section,
+body[data-nairova-theme] header {
+  border-radius: var(--radius-md);
+}
+body[data-nairova-theme] button.bg-\[\#6C5CE7\],
+body[data-nairova-theme] .btn-primary {
+  background-color: var(--accent-primary) !important;
+  border-color: var(--accent-primary) !important;
+  color: var(--accent-foreground) !important;
+}
+/* NAIROVA_THEME_TOKENS_END */
+
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; }
