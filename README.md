@@ -1,4 +1,4 @@
-# Vickystudy
+# School Library Book Catalog
 
 Exported from Nairova AI App Builder Studio.
 
